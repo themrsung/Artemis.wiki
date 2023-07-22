@@ -52,3 +52,15 @@ Note that quaternion multiplication is non-commutative. (their order matters)
 
 Rotation of objects is automatically handled in `ArtemisObject#rotate`,
 and most developers won't have to worry about rotating individual quaternions.
+
+## Scaling a Rotation Quaternion
+Scaling rotation quaternions is not as simple as performing quaternion-scalar multiplication.
+There is a dedicated `Quaternion#scale(double)` method for scaling rotation quaternions.
+
+For those who are interested in how the method works, here's the explanation.
+
+Firstly, the rotation quaternion is converted to axis/angle notation by splitting the scalar and vector parts.
+Then, only the angle is scaled by the given scalar.
+Finally, the scaled angle and axis is converted back to a rotation quaternion.
+
+This is just the concept of how it works, and the actual implementation is a simplified equation of doing this efficiently.
