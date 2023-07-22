@@ -52,7 +52,7 @@ These methods can be accessed by a vector instance.
 
 Vectors can be rotated by providing a rotation quaternion.
 Rotation quaternions can be built using a [RotationBuilder](https://github.com/themrsung/Artemis/wiki/RotationBuilder)
-if you are migrating from Euler angles.
+if you are migrating from Euler angles. (yaw, pitch, roll)
 
     final Quaternion rq = Quaternion.fromAxisAngle(POSITIVE_Y, Math.toRadians(90));
     final Vector v = Vector.POSITIVE_Z.rotate(rq);
