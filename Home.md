@@ -2,6 +2,7 @@
 Welcome to the Artemis wiki!
 
 Artemis is a lightweight 3D game engine designed to minimize the development time of games.
+Users with game development experience can skip directly to [Advanced Setup](https://github.com/themrsung/Artemis/wiki#advanced-setup).
 
 ## Getting Started
 This section is reserved for novice developers who are relatively new to Java.
