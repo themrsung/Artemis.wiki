@@ -111,8 +111,8 @@ The engine can be stopped by calling `Artemis#stop()` from anywhere in your code
 
 If you encounter any issues, feel free to contact me and I'll help you out as far as I can.
 
-Email: themrsung@gmail.com
-Discord: themrsung
+- Email: themrsung@gmail.com
+- Discord: themrsung
 
 
 
