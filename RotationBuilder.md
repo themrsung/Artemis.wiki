@@ -23,8 +23,11 @@ All definitions follow the right-hand-rule of its axes' corresponding positive u
 First, you need to obtain an instance of `RotationBuilder`.
 This can be achieved by either a constructor call, or a static initializer.
 
-    final RotationBuilder builder = new RotationBuilder(); // Initializes a builder class with no rotation
-    final RotationBuilder builderFromYaw = RotationBuilder().fromYawDegrees(23); // Initializes a builder class with 23 degrees of yaw
+    // Initializes a builder class with no rotation
+    final RotationBuilder builder = new RotationBuilder();
+
+    // Initializes a builder class with 23 degrees of yaw
+    final RotationBuilder builderFromYaw = RotationBuilder().fromYawDegrees(23);
 
 Then, you can add or subtract both Euler angles and axis/angle notation as many times as you wish.
 
