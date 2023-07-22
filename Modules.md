@@ -22,6 +22,61 @@ The scheduler has an arbitrary accuracy (defaults to 1ms).
 This accuracy is the amount of time the scheduler will sleep between each loop of calling every task.
 Tasks can designate a higher interval, if they do not require to be called every tick.
 
+### Scheduling tasks
+This also applies to `AsyncScheduler`.
+
+You can schedule tasks by either using an anonymous class, or using a dedicated class.
+Anonymous tasks can be useful for quick debugging tasks, such as printing a property of an object every few seconds.
+Dedicated tasks are used to define regular behavior the engine should execute every specified interval.
+
+Using an anonymous class:
+    
+    // Using TaskAdapter is easier compared to implementing every method in Task
+    Artemis.getSyncScheduler().registerTask(new TaskAdapter() {
+        @Override
+        public void execute(@Nonnull Duration delta) {
+            System.out.println("This task took " + delta.getStandardSeconds() + " seconds to execute.");
+        }
+    });
+
+Using a dedicated class:
+
+    public class MyTask extends TaskAdapter {
+        @Override
+        public void execute(@Nonnull Duration delta) {
+            System.out.println("This task took " + delta.getStandardSeconds() + " seconds to execute.");
+        }
+        
+        @Override
+        @Nonnull
+        public Duration getInterval() {
+            return Duration.standardSeconds(3); // This will set the interval to 3 seconds
+        }
+    }
+
+For the first execution, the scheduler will wait for the interval to pass before calling the task.
+Thus, self-cancelling tasks can be used as a delayed one-time task.
+Although this is not recommended, since the scheduler was not built for this purpose.
+
+    // This is not recommended
+    public class OneTimeTask extends TaskAdapter {
+        @Override
+        public void execute(@Nonnull Duration delta) {
+            System.out.println("This will only be printed once.");
+        }
+
+        @Override
+        @Nonnull
+        public Duration getInterval() {
+            return Duration.standardSeconds(5); // Task will be executed once after 5 seconds
+        }
+
+        @Override
+        public void onRegistered(@Nonnull Scheduler scheduler) {
+            scheduler.unregisterTask(this);
+        }
+    }
+
 ## AsyncScheduler
 [AsyncScheduler](https://github.com/themrsung/Artemis/blob/master/src/main/java/oasis/artemis/task/lifecycle/AsyncScheduler.java)
 is an asynchronous scheduler with multiple threads.
