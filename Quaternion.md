@@ -54,7 +54,8 @@ Rotation of objects is automatically handled in `ArtemisObject#rotate`,
 and most developers won't have to worry about rotating individual quaternions.
 
 ## Scaling a Rotation Quaternion
-Scaling rotation quaternions is not as simple as performing quaternion-scalar multiplication.
+Scaling rotation quaternions is not as simple as performing quaternion-scalar multiplication
+since that would change the magnitude of the quaternion, making it no longer a rotation quaternion.
 There is a dedicated `Quaternion#scale(double)` method for scaling rotation quaternions.
 
 For those who are interested in how the method works, here's the explanation.
