@@ -15,6 +15,9 @@ Let's register a basic task which prints "Hello world" every 3 seconds.
 
     // Using the asynchronous scheduler is recommended for trivial tasks
     Artemis.getAsyncScheduler().registerTask(new TaskAdapter() {
+        // TaskAdapter is an adapter class for the interface Task
+        // Adapter classes make implementing interfaces easier
+
         @Override
         public void execute(@Nonnull Duration delta) {
             // Delta gives you the exact amount of time the scheduler took to execute this task
