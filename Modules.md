@@ -117,7 +117,7 @@ Events can be created by implementing the `Event` interface.
 ### Listeners
 
 You can handle the event by implementing the `Listener` interface.
-The naming convention for handler methods is `onEventName()`.
+The naming convention for handler methods is `onSomethingHappened()` for `SomethingHappenedEvent`.
 
     public class MyListener implements Listener {
         // The annotation lets the event manager know this method handles your event
