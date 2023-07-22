@@ -35,7 +35,7 @@ Let's register a basic task which prints "Hello world" every 3 seconds.
 Now that you know how to handle tasks, let's make a simple event and call it.
 Create an empty class and name it whatever you want. I'll be using `GameStartedEvent` as an example.
 
-    // This will be out event
+    // This will be our event
     public class GameStartedEvent implements Event {
         public GameStartedEvent() {
             // This sets the time of this event to the current system time
