@@ -12,7 +12,7 @@ Matrices can be declared by either providing the dimensions, or a two-dimensiona
     final Matrix m = new Matrix(2, 3); // Defines an empty matrix with 2 rows and 3 columns
     final Matrix n = new Matrix(2, 3, 3.14); // Defines a 2x3 matrix, then fills it with 3.14
 
-    final Matrix o = new Matrix(new double[][] {{1, 2, 3}, {4, 5, 6}}); // Defines the values in the one line
+    final Matrix o = new Matrix(new double[][] {{1, 2, 3}, {4, 5, 6}}); // Defines the values in one line
 
 ## Constraints
 In order to ensure flawless arithmetic between matrices and vectors, the `@Numeric` constraint is enforced in the constructor.
