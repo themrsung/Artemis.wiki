@@ -43,7 +43,7 @@ Vectors support both vector-vector and vector-scalar arithmetic.
 These methods can be accessed by a vector instance.
 
     final Vector v = new Vector(10, 0, 0);
-    final Vector p = new Vector(0, 10, 0);
+    final Vector p = new Vector(0, 10, 10);
     final Vector q = v.add(p);
 
     System.out.println(q); // This will print Vector{x=10.0, y=10.0, z=10.0}
