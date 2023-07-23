@@ -13,7 +13,7 @@ There is also a non-abstract class `SimpleObject`, which can be useful for quick
 All first-party objects provide a `Builder` class for easier implementation.
 Builders can be accessed by their static getter method `ClassName#builder()`.
 
-Here's an example of creating a rotating 100m sphere with a mass of 100kg
+Here's an example of creating a rotating 100m sphere with a mass of 100kg.
 
     final ArtemisObject sphere = SimpleObject.builder()
         .rotationRate(Quaternion.fromAxisAngle(Vector.POSITIVE_Y, Math.toRadians(45)))
