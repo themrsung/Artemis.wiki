@@ -10,7 +10,7 @@ There is also a non-abstract class `SimpleObject`, which can be useful for quick
     // It is customary to use interfaces for type definitions
     final ArtemisObject object = SimpleObject.builder().build(); // This will initialize an object with no properties
 
-All first-party objects provide a `Builder` class for easier implementation.
+All first-party objects provide a `Builder` class for easier instantiation.
 Builders can be accessed by their static getter method `ClassName#builder()`.
 
 Here's an example of creating a rotating 100m sphere with a mass of 100kg.
