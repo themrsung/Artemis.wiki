@@ -35,7 +35,7 @@ Matrices can also be iterated.
     }
 
 ## Arithmetic
-Matrix-matrix arithmetic is supported natively by static methods in [Numbers](https://github.com/themrsung/Artemis/blob/master/src/main/java/oasis/artemis/util/Numbers.java).
+Matrix-matrix arithmetic is supported natively by static methods in [Numbers](https://github.com/themrsung/Artemis/blob/master/src/main/java/oasis/artemis/util/math/Numbers.java).
 
     final Matrix m = new Matrix(3, 3, 1);
     final Matrix n = new Matrix(3, 3, 2);
